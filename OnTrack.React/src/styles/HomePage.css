@@ -1,0 +1,36 @@
+.home-page-root-container {
+    display: grid;
+    grid-template-columns: auto 1fr;
+}
+
+.navigation-view-container-home-page {
+    box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.15);
+    z-index: 1;
+}
+
+.preferences-button-home-page:hover {
+    color: var(--colorBrandForegroundLinkPressed);
+}
+
+.preferences-button-home-page:visited {
+    color: unset;
+}
+
+.navigation-view-main-content {
+    height: calc(100vh - var(--app-header-height));
+    max-height: calc(100vh - var(--app-header-height));
+    overflow-y: auto;
+}
+
+@media screen and (min-width: 768px) {
+
+    .preferences-button-home-page {
+        bottom: 10px;
+        right: 0px;
+        width: 100%;
+        text-align: center;
+        padding: 0px;
+        padding-bottom: 10px;
+        padding-top: 10px;
+    }
+}

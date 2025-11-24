@@ -1,0 +1,47 @@
+trigger:
+  - none
+
+pool:
+  name: Azure Pipelines
+  vmImage: ubuntu-latest
+
+steps:
+
+- task: NodeTaskRunnerInstaller@0
+  inputs:
+    nodeVersion: '10'
+
+- task: Npm@1
+  displayName: Instalar NPM
+  inputs:
+    command: 'custom'
+    customCommand: 'install'
+
+- task: Bash@3
+  displayName: Criar o arquivo .env.production.local
+  inputs:
+    targetType: 'inline'
+    script: |
+      echo "REACT_APP_API_URL=$(API_URL)" > .env.production.local
+      echo "REACT_APP_MAP_API_KEY=$(GOOGLE_MAPS_KEY)" >> .env.production.local
+      echo "GENERATE_SOURCEMAP=false" >> .env.production.local
+
+
+- task: Npm@1
+  displayName: 'Criar artefatos de publicação web'
+  inputs:
+    command: 'custom'
+    customCommand: 'run build'
+
+- task: Npm@1
+  displayName: 'Instalar o Firebase'
+  inputs:
+    command: 'custom'
+    customCommand: 'install -g firebase-tools'
+
+- task: Bash@3
+  displayName: Deploy no Firebase
+  inputs:
+    targetType: 'inline'
+    script: |
+      firebase deploy --token $(FIREBASE_TOKEN)

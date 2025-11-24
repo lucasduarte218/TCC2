@@ -1,0 +1,1 @@
+enum PaymentOrderStatus { unpaid, paid }

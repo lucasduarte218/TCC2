@@ -1,0 +1,35 @@
+.order-status-timeline-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.order-status-timeline-list-item {
+    display: grid;
+    grid-template-columns: 45px 1fr;
+    gap: 6px;
+    align-items: center;
+}
+
+.order-status-timeline-list-circle {
+    width: 32px;
+    height: 32px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 8px auto;
+    color: var(--colorNeutralBackground1);
+    z-index: 0;
+}
+
+.order-status-timeline-line {
+    height: calc(100% - 18px);
+    border-left: 2px dotted var(--colorNeutralForeground3);
+    width: 1px;
+    left: 22px;
+    right: 0;
+    margin: 8px 0;
+    position: absolute;
+    z-index: 0;
+}

@@ -1,0 +1,18 @@
+.skeleton_items_root {
+    margin: 4px;
+    display: flex;
+    gap: 8px;
+}
+
+@keyframes blinker {
+    40% {
+        opacity: 0.2;
+    }
+}
+
+.delivery_window_inprogress_blink {
+    animation: blinker 2s linear infinite;
+    background-color: var(--colorCompoundBrandForeground1Pressed);
+    border-radius: 2px;
+    padding: 1px;
+}

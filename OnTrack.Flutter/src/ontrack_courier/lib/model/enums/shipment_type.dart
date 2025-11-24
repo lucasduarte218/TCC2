@@ -1,0 +1,4 @@
+enum ShipmentType {
+  delivery,
+  pickup,
+}

@@ -1,0 +1,18 @@
+.marker_label {
+    -webkit-text-stroke-width: 0.5px;
+    -webkit-text-stroke-color: var(--colorNeutralForeground1);
+    font-size: 14px;
+    background-color: var(--colorNeutralBackgroundAlpha2);
+    border-radius: 4px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 2px;
+    max-width: 128px;
+    align-self: center;
+    text-wrap: pretty;
+    text-overflow: ellipsis;
+    word-wrap: break-word;
+}
+
+.gm-style iframe+div {
+    border: none !important;
+}

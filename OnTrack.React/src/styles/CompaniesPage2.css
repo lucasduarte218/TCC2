@@ -1,0 +1,107 @@
+.bold-header {
+  font-weight: bold;
+  height: 40px;
+  background-color: var(--vai-vuado-color);
+  border-bottom: 2px solid var(--vai-vuado-color-hover); /* Linha divisória abaixo do header */
+  padding: 8px;
+  text-align: left; /* Alinha o texto à esquerda */
+}
+
+/* Borda entre as colunas do header */
+.bold-header:not(:last-child) {
+  border-right: 1px solid var(--vai-vuado-color-hover); /* Cor do background para bordas verticais */
+}
+
+.input-container {
+  max-width: 300px;
+}
+
+.custom-input {
+  padding: 10px;
+}
+
+.card-company-description {
+  font-weight: bold;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+
+.actions-container {
+  display: flex;
+  align-items: center;
+}
+
+.input-container {
+  display: flex;
+  align-items: center;
+  padding: 0px 10px;
+}
+
+.custom-input {
+  height: 40px;
+}
+
+.add-button {
+  margin-left: -1px;
+  padding: 10px 20px;
+  border: none;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  cursor: pointer;
+  height: 40px;
+  color: var(--vai-vuado-color);
+  background-color: var(--vai-vuado-color);
+}
+
+.add-button:hover {
+  background-color: #005a9e;
+}
+
+.background-cell {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 8px;
+}
+
+.background-cell.email {
+  min-width: 200px;
+}
+
+.background-cell.actions {
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+@media (max-width: 768px) {
+  .background-cell.email {
+      display: none; /* Esconde a coluna de email em telas pequenas */
+  }
+
+  .actions-cell {
+      width: 60px; /* Ajusta a largura da coluna de ações se necessário */
+  }
+
+  /* Você pode ajustar a largura dos botões para que ocupem menos espaço */
+  .background-cell.actions {
+      justify-content: center; /* Centraliza os botões de ação */
+  }
+}
+.actions-cell {
+  font-weight: bold;
+  height: 40px;
+  background-color: var(--vai-vuado-color);
+  border-bottom: 2px solid var(--vai-vuado-color-hover); /* Linha divisória abaixo do header */
+  padding: 8px;
+  text-align: left; /* Alinha o texto à esquerda */
+  width: 120px; /* Ajuste o valor conforme necessário para caber os ícones */
+  text-align: center; /* Centraliza os ícones */
+}

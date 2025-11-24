@@ -1,0 +1,25 @@
+.employees-wrapper {
+    padding: 4px 8px 12px 8px
+}
+
+.employeeCardList {
+    margin: 8px 0px;
+}
+
+.employeeList {
+    list-style-type: none;
+    padding: 0px;
+}
+
+.employeeDeleteTable {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.employeeDeleteTable td,
+.employeeDeleteTable th {
+
+    border: 1px solid #83838336;
+    text-align: left;
+    padding: 8px;
+}

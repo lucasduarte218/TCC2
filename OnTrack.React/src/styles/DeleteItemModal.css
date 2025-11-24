@@ -1,0 +1,17 @@
+.delete-item-modal-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.delete-item-modal-table td,
+.delete-item-modal-table th {
+
+    border: 1px solid #83838336;
+    text-align: center;
+    padding: 8px;
+}
+
+.delete-item-modal-message-bar-root {
+    margin-top: 4px;
+    max-width: 100%;
+}

@@ -1,0 +1,9 @@
+.companies-wrapper {
+    padding: 0px 10px;
+}
+
+.companies-page-grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-gap: 6px;
+}

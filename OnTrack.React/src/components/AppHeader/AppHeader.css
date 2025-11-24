@@ -1,0 +1,44 @@
+.app-header {
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+    z-index: 1;
+    background: var(--vai-vuado-color);
+    height: var(--app-header-height);
+    display: grid;
+    grid-template-columns: 1fr auto;
+}
+
+.brand_image_app_header {
+    flex-direction: row;
+    align-items: center;
+    font-size: 22px;
+    font-family: 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica';
+    font-weight: 500;
+    width: 92px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.brand_image_app_header img {
+    width: 32px;
+    height: 32px;
+    margin: 2px 8px 0px 8px;
+    filter: drop-shadow(1px -2px 3px rgba(0, 0, 0, 0.4));
+}
+
+.app-header-nav ul {
+    list-style: none;
+}
+
+.app-header-nav ul li {
+    display: inline-block;
+    margin: 0px 4px;
+}
+
+.app-header-nav ul li a {
+    text-decoration: none;
+    padding: 4px 6px;
+}
+
+.separator {
+    margin: 0 10px;
+}

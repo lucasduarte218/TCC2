@@ -1,0 +1,29 @@
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    margin: 20px 0px;
+}
+
+.pagination li {
+    margin: 18px 10px;
+}
+
+.pagination li a {
+    display: block;
+    padding: 5px 10px;
+    border: 1px solid rgba(128, 128, 128, 0.2);
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.pagination li.active a {
+    background-color: var(--colorBrandForeground1);
+    color: white;
+}
+
+.pagination li.previous a,
+.pagination li.next a {
+    font-weight: bold;
+}

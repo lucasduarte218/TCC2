@@ -1,0 +1,55 @@
+.orders-map-root-container {
+    display: grid;
+    grid-template-columns: 400px auto;
+    overflow-y: hidden;
+}
+
+.orders-map-left-panel-container {
+    overflow-y: auto;
+    max-height: calc(100vh - var(--app-header-height) - 16px);
+    padding: 4px 8px 12px 8px;
+}
+
+.order-list-item-card-body-container {
+    display: grid;
+    grid-template-columns: 20px auto;
+    vertical-align: center;
+    gap: 4px;
+}
+
+.gm-style .gm-style-iw-c {
+    padding-right: 0px !important;
+    padding-bottom: 0px !important;
+    max-width: 700px !important;
+    max-height: 326px !important;
+    min-width: 0px !important;
+    padding: 0px;
+    position: absolute;
+    box-sizing: border-box;
+    overflow: hidden;
+    top: 0;
+    left: 0;
+    transform: translate(-50%, -100%);
+    background-color: var(--colorNeutralBackground1);
+    border-radius: 8px;
+    box-shadow: 0 2px 7px 1px rgba(0, 0, 0, 0.3);
+}
+
+.gm-style .gm-style-iw-tc::after {
+    background-color: var(--colorNeutralBackground1);
+}
+
+.gm-ui-hover-effect>span {
+    background-color: var(--colorNeutralForeground1);
+}
+
+@media screen and (max-width: 767px) {
+    .orders-map-root-container {
+        grid-template-columns: auto;
+    }
+
+    .orders-map-left-panel-container {
+        overflow-y: unset;
+        max-height: unset;
+    }
+}

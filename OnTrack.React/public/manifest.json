@@ -1,0 +1,151 @@
+{
+  "short_name": "Vai Vuado",
+  "name": "Vai Vuado - Coletas e Entregas",
+  "description": "Vai Vuado é um aplicativo que facilita a coleta e a entrega de encomendas, permitindo o gerenciamento de entregas e entregadores de forma rápida e segura",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "256x256",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "assets/logos/logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "assets/logos/logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    },
+    {
+      "src": "assets/logos/maskable/icon_x48.png",
+      "sizes": "48x48",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/logos/maskable/icon_x72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/logos/maskable/icon_x96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/logos/maskable/icon_x128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/logos/maskable/icon_x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/logos/maskable/icon_x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/logos/maskable/icon_x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "/?source=pwa",
+  "start_url": "/?source=pwa",
+  "theme_color": "#FF6B00",
+  "background_color": "#FF6B00",
+  "shortcuts": [
+    {
+      "name": "Pedidos",
+      "short_name": "Pedidos",
+      "description": "Visualize todos os pedidos",
+      "url": "/orders?source=pwa",
+      "icons": [
+        {
+          "src": "/assets/shortcuts-icons/orders.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Rotas",
+      "short_name": "Rotas",
+      "description": "Explore todas as rotas de entrega",
+      "url": "/delivery-windows?source=pwa",
+      "icons": [
+        {
+          "src": "/assets/shortcuts-icons/deliveryWindows.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Empresas",
+      "short_name": "Empresas",
+      "description": "Acesse informações sobre as empresas associadas",
+      "url": "/companies?source=pwa",
+      "icons": [
+        {
+          "src": "/assets/shortcuts-icons/companies.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Usuários",
+      "short_name": "Usuários",
+      "description": "Veja detalhes sobre os usuários",
+      "url": "/usuários?source=pwa",
+      "icons": [
+        {
+          "src": "/assets/shortcuts-icons/employees.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Preferências",
+      "short_name": "Preferências",
+      "description": "Ajuste suas preferências no aplicativo",
+      "url": "/preferences?source=pwa",
+      "icons": [
+        {
+          "src": "/assets/shortcuts-icons/preferences.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "display": "standalone",
+  "scope": "/",
+  "display_override": [
+    "minimal-ui"
+  ],
+  "screenshots": [
+    {
+      "src": "assets/screenshots/windows-screenshot.webp",
+      "sizes": "1919x1079",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "Tela inicial do Portal Vai Vuado  "
+    },
+    {
+      "src": "assets/screenshots/mobile-screenshot.webp",
+      "sizes": "387x844",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Tela inicial do Portal Vai Vuado"
+    }
+  ]
+}

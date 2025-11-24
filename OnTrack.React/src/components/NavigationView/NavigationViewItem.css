@@ -1,0 +1,29 @@
+.navigation-view-link {
+    text-decoration: unset;
+    color: unset;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px;
+    flex-direction: column;
+    text-align: center;
+    max-width: 100px;
+    align-items: center;
+    cursor: pointer;
+}
+
+.navigation-view-link:hover {
+    color: var(--colorBrandForegroundLinkSelected);
+}
+
+.navigation-view-link:visited {
+    color: unset;
+}
+
+@media screen and (min-width: 768px) {
+    .navigation-view-link {
+        flex-direction: column;
+        text-align: center;
+        max-width: 100px;
+        align-items: center;
+    }
+}

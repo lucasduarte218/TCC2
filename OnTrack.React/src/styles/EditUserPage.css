@@ -1,0 +1,66 @@
+.edit-user-page-root-container {
+    padding: 4px 8px 12px 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-width: 920px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.editUserForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 8px;
+    max-width: 920px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.editUserFormSection {
+    gap: 12px;
+    display: grid;
+    background-color: var(--colorNeutralBackground1Hover);
+    padding: 18px;
+    box-shadow: 0px 2px 10px var(--colorNeutralShadowAmbient);
+    border: 1px solid var(--colorNeutralShadowAmbientDarker);
+    border-radius: var(--borderRadiusLarge);
+}
+
+.toast {
+    position: fixed;
+    bottom: 16px;
+    /* Distância do fundo da tela */
+    left: 50%;
+    transform: translateX(-50%);
+    /* Centraliza horizontalmente */
+    background-color: #4CAF50;
+    /* Cor verde */
+    color: white;
+    padding: 16px;
+    border-radius: 5px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    font-size: 16px;
+    z-index: 9999;
+    opacity: 0;
+    animation: showToast 4s forwards;
+}
+
+/* Animação do toast */
+@keyframes showToast {
+    0% {
+        opacity: 0;
+        transform: translateX(-50%) scale(0.8);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateX(-50%) scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateX(-50%) scale(0.8);
+    }
+}

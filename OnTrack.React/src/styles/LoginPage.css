@@ -1,0 +1,73 @@
+.login-page-container {
+    display: grid;
+    grid-template-columns: 0fr 1fr;
+    height: 100vh;
+    align-items: center;
+}
+
+.login-page-pane1 {
+    height: 100%;
+    background: var(--colorBrandBackground);
+}
+
+.login-page-pane1>img {
+    display: flex;
+    height: 100%;
+    margin: auto;
+    width: 80%;
+    max-width: 520px;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-form-container {
+    display: grid;
+    width: 80%;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    grid-gap: 10px;
+    align-self: stretch;
+    justify-self: stretch;
+}
+
+.appName {
+    justify-self: center;
+    margin-top: -50px;
+    font-size: 30px;
+    font-family: 'Segoe UI Variable Display',
+        'Segoe UI',
+        Tahoma,
+        Geneva,
+        Verdana,
+        sans-serif
+}
+
+.appLogo {
+    width: 240px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: -35px;
+    margin-bottom: -15px;
+}
+
+.error-message {
+    color: var(--colorPaletteRedForeground1);
+}
+
+.links-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+
+@media screen and (min-width: 768px) {
+    .login-page-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .login-form-container {
+        width: 80%;
+    }
+}
